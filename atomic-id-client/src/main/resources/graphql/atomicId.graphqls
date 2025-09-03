@@ -1,0 +1,13 @@
+type AtomicIdResponse {
+    request: Int
+    atomicId: ID
+}
+
+type Query {
+
+    required: String
+}
+type Subscription {
+
+    increment(path: String, times: Int): AtomicIdResponse
+}
